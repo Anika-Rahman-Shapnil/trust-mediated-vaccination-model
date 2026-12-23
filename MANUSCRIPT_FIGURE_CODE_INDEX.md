@@ -26,10 +26,9 @@ This index links the figures in the manuscript to their corresponding Python not
 | 16(b) | Zoomed post-outbreak behavior-driven time series | `epidemic_model_analysis.ipynb` | 14 |
 | 16(c) | Instantaneous social payoff under BDO and CVO | `epidemic_model_analysis.ipynb` | 15 |
 | 17 | Social Efficiency Deficit (SED) across (λ, μ) | `epidemic_model_analysis.ipynb` | 5 |
-| 18(a) | Cumulative Social Payoff (CSP) under BDO across (λ, μ) | `epidemic_model_analysis.ipynb` | 5 |
-| 18(b) | Cumulative Social Payoff (CSP) at CVO across (λ, μ) | `epidemic_model_analysis.ipynb` | 5 |
-| 19 | Economic sensitivity to infection and vaccination cost weights | `epidemic_model_analysis.ipynb` | 5 |
-
+| 18(a) | Optimal constant vaccination preference across infection and vaccination costs | `epidemic_model_analysis.ipynb` | 5 |
+| 18(b) | Cumulative Social Payoff at CVO across infection and vaccination costs | `epidemic_model_analysis.ipynb` | 5 |
+| 18(c) | Social Efficiency Deficit across infection and vaccination costs | `epidemic_model_analysis.ipynb` | 5 |
 ## Computational conventions
 
 The manuscript distinguishes the **instantaneous social payoff rate**
@@ -52,7 +51,7 @@ The Social Efficiency Deficit is defined as \(\mathrm{SED}=\mathrm{CSP}_{\mathrm
 
 1. Install the dependencies listed in [`requirements.txt`](requirements.txt).
 2. Open the relevant notebook in [`notebooks/`](notebooks/) and run its prerequisite cells before the indicated plotting cell.
-3. For Figures **17–19**, the heatmap plotting cell uses precomputed convergence results: it reads an existing `results[1e-9]` entry or loads `convergence_rtol_1e-09.npz`. Generate or provide those results before running the heatmap cell.
+3. For Figures **17–18**, the heatmap plotting cell uses precomputed convergence results: it reads an existing `results[1e-9]` entry or loads `convergence_rtol_1e-09.npz`. Generate or provide those results before running the heatmap cell.
 4. Compare the generated panel, parameters and axis labels with the manuscript. Some notebook cells generate more than one plot, including exploratory outputs not used in the manuscript.
 
 The compartmental schematic (Figure 1) and numerical tables are outside the scope of this figure index. The source-cell mapping is based on inspection of the supplied manuscript, notebook code and stored outputs; it is not a claim that every notebook has been executed successfully from a clean environment.
