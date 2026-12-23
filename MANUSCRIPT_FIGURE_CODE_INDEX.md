@@ -2,7 +2,7 @@
 
 **Manuscript:** *Trust-Mediated Vaccination Feedback and the Saddle-Node Elimination of Endemic Equilibria in an Epidemic Model*
 
-This index links the figures in the 44-page manuscript to their corresponding Python notebook cells. The mapping follows the scientific content of the panels, not the filenames of exported images. Cell numbers are **1-based** and refer to the supplied notebook versions.
+This index links the figures in the manuscript to their corresponding Python notebook cells. The mapping follows the scientific content of the panels, not the filenames of exported images. Cell numbers are **1-based** and refer to the supplied notebook versions.
 
 ## Figure index
 
@@ -17,11 +17,11 @@ This index links the figures in the 44-page manuscript to their corresponding Py
 | 8 | Global and enlarged equilibrium maps in the (Θ, Tc) plane | `equilibrium_bifurcation_analysis.ipynb` | 6 |
 | 9 | Equilibrium branches under direct vaccine waning | `epidemic_model_analysis.ipynb` | 19 |
 | 10 | Infection dynamics with and without direct vaccine waning | `epidemic_model_analysis.ipynb` | 18 |
-| 11 | Initial-condition-dependent epidemic trajectories | `epidemic_simulations.ipynb` | 3 |
+| 11 | Initial-condition-dependent epidemic trajectories | `epidemic_simulations.ipynb` | 4 |
 | 12 | Epidemic dynamics with and without infection-driven feedback | `equilibrium_bifurcation_analysis.ipynb` | 7 |
 | 13 | Sensitivity to the initial behavioral state | `epidemic_model_analysis.ipynb` | 17 |
-| 14 | Baseline epidemic and behavioral dynamics | `epidemic_simulations.ipynb` | 1 |
-| 15 | Epidemic trajectories in four parameter scenarios | `epidemic_simulations.ipynb` | 1 |
+| 14 | Baseline epidemic and behavioral dynamics | `epidemic_simulations.ipynb` | 2 |
+| 15 | Epidemic trajectories in four parameter scenarios | `epidemic_simulations.ipynb` | 2 |
 | 16(a) | Full behavior-driven time series | `epidemic_model_analysis.ipynb` | 12 |
 | 16(b) | Zoomed post-outbreak behavior-driven time series | `epidemic_model_analysis.ipynb` | 14 |
 | 16(c) | Instantaneous social payoff under BDO and CVO | `epidemic_model_analysis.ipynb` | 15 |
